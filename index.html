@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conferir Pressão Arterial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="btn-noturno" onclick="toggleDarkMode()">🌙</button>
+
+    <h1>Conferir Pressão Arterial (PA)🩺</h1>
+
+<div class="container-campos">
+
+  <div>
+ <label for="sistolica">PA sistólica:</label>
+ <input type="number" id="sistolica" placeholder="Valor da PA sistólica"> 
+  </div>
+
+  <div>
+ <label for="diastolica">PA diastólica:</label>
+ <input type="number" id="diastolica" placeholder="Valor da PA diastólica">
+  </div>
+
+</div>
+
+    <button onclick="pressaoArterial()">Conferir Pressão Arterial 🩺</button>
+    <button class="btn-limpar" onclick="limpar()">Limpar</button>
+    
+
+    <div class="container-resultado">
+        <h2 id="resultado"></h2>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script> 
+
+    <script src="script.js"></script>
+</body>
+</html>
